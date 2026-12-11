@@ -1,0 +1,7 @@
+# Never commit real secrets or certificates
+.env
+*.key
+*.pem
+*.crt
+secrets/
+backups/
